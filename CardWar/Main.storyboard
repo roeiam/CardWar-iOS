@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="NAV-nv-001">
+    <device id="retina6_12" orientation="landscape" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <scene sceneID="NAV-sc-000">
+            <objects>
+                <navigationController navigationBarHidden="YES" id="NAV-nv-001" sceneMemberID="viewController">
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="NAV-nv-002">
+                        <rect key="frame" x="0.0" y="0.0" width="852" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="MNU-vc-001" kind="relationship" relationship="rootViewController" id="SEG-sg-000"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="NAV-fr-009" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+        </scene>
+        <scene sceneID="MNU-sc-000">
+            <objects>
+                <viewController id="MNU-vc-001" customClass="MenuViewController" customModule="CardWar" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="MNU-vw-002">
+                        <rect key="frame" x="0.0" y="0.0" width="852" height="393"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="MNU-in-010">
+                                <rect key="frame" x="376" y="16" width="100" height="34"/>
+                                
+                                
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="18"/>
+                                <state key="normal" title="Insert name"/>
+                                
+                                <connections><action selector="insertNameTapped:" destination="MNU-vc-001" eventType="touchUpInside" id="act-01-tca"/></connections>
+                            </button><label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Hi" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MNU-he-011">
+                                <rect key="frame" x="400" y="54" width="52" height="38"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="32"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label><label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Waiting for location..." textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MNU-st-012">
+                                <rect key="frame" x="340" y="190" width="172" height="20"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label><button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="MNU-st-013">
+                                <rect key="frame" x="341" y="298" width="170" height="54"/>
+                                <constraints><constraint firstAttribute="width" constant="170" id="own-02-nwo"/><constraint firstAttribute="height" constant="54" id="own-03-nwo"/></constraints>
+                                <color key="backgroundColor" red="0.27000000000000002" green="0.45000000000000001" blue="0.77000000000000002" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="20"/>
+                                <state key="normal" title="START"><color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/></state>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="10"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections><action selector="startTapped:" destination="MNU-vc-001" eventType="touchUpInside" id="act-04-tca"/></connections>
+                            </button><imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="GlobeWestHalf" translatesAutoresizingMaskIntoConstraints="NO" id="MNU-we-014">
+                                <rect key="frame" x="99" y="117" width="75" height="150"/>
+                                <constraints><constraint firstAttribute="width" constant="75" id="own-05-nwo"/><constraint firstAttribute="height" constant="150" id="own-06-nwo"/></constraints>
+                                
+                            </imageView><label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="West Side" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MNU-we-015">
+                                <rect key="frame" x="96" y="279" width="81" height="20"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label><imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="GlobeEastHalf" translatesAutoresizingMaskIntoConstraints="NO" id="MNU-ea-016">
+                                <rect key="frame" x="678" y="117" width="75" height="150"/>
+                                <constraints><constraint firstAttribute="width" constant="75" id="own-07-nwo"/><constraint firstAttribute="height" constant="150" id="own-08-nwo"/></constraints>
+                                
+                            </imageView><label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="East Side" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MNU-ea-017">
+                                <rect key="frame" x="677" y="279" width="77" height="20"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="MNU-sa-003"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="MNU-in-010" firstAttribute="top" secondItem="MNU-sa-003" secondAttribute="top" constant="16" id="con-09-noc"/><constraint firstItem="MNU-in-010" firstAttribute="centerX" secondItem="MNU-sa-003" secondAttribute="centerX" id="con-10-noc"/><constraint firstItem="MNU-he-011" firstAttribute="top" secondItem="MNU-in-010" secondAttribute="bottom" constant="4" id="con-11-noc"/><constraint firstItem="MNU-he-011" firstAttribute="centerX" secondItem="MNU-sa-003" secondAttribute="centerX" id="con-12-noc"/><constraint firstItem="MNU-st-012" firstAttribute="centerX" secondItem="MNU-sa-003" secondAttribute="centerX" id="con-13-noc"/><constraint firstItem="MNU-st-012" firstAttribute="centerY" secondItem="MNU-sa-003" secondAttribute="centerY" constant="10" id="con-14-noc"/><constraint firstItem="MNU-st-012" firstAttribute="width" relation="lessThanOrEqual" secondItem="MNU-sa-003" secondAttribute="width" multiplier="0.45" id="con-15-noc"/><constraint firstItem="MNU-sa-003" firstAttribute="bottom" secondItem="MNU-st-013" secondAttribute="bottom" constant="20" id="con-16-noc"/><constraint firstItem="MNU-st-013" firstAttribute="centerX" secondItem="MNU-sa-003" secondAttribute="centerX" id="con-17-noc"/><constraint firstItem="MNU-we-014" firstAttribute="leading" secondItem="MNU-sa-003" secondAttribute="leading" constant="40" id="con-18-noc"/><constraint firstItem="MNU-we-014" firstAttribute="centerY" secondItem="MNU-sa-003" secondAttribute="centerY" constant="10" id="con-19-noc"/><constraint firstItem="MNU-we-015" firstAttribute="top" secondItem="MNU-we-014" secondAttribute="bottom" constant="12" id="con-20-noc"/><constraint firstItem="MNU-we-015" firstAttribute="centerX" secondItem="MNU-we-014" secondAttribute="centerX" id="con-21-noc"/><constraint firstItem="MNU-sa-003" firstAttribute="trailing" secondItem="MNU-ea-016" secondAttribute="trailing" constant="40" id="con-22-noc"/><constraint firstItem="MNU-ea-016" firstAttribute="centerY" secondItem="MNU-sa-003" secondAttribute="centerY" constant="10" id="con-23-noc"/><constraint firstItem="MNU-ea-017" firstAttribute="top" secondItem="MNU-ea-016" secondAttribute="bottom" constant="12" id="con-24-noc"/><constraint firstItem="MNU-ea-017" firstAttribute="centerX" secondItem="MNU-ea-016" secondAttribute="centerX" id="con-25-noc"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="insertNameButton" destination="MNU-in-010" id="out-26-tuo"/><outlet property="helloLabel" destination="MNU-he-011" id="out-27-tuo"/><outlet property="statusLabel" destination="MNU-st-012" id="out-28-tuo"/><outlet property="startButton" destination="MNU-st-013" id="out-29-tuo"/><outlet property="westImageView" destination="MNU-we-014" id="out-30-tuo"/><outlet property="westLabel" destination="MNU-we-015" id="out-31-tuo"/><outlet property="eastImageView" destination="MNU-ea-016" id="out-32-tuo"/><outlet property="eastLabel" destination="MNU-ea-017" id="out-33-tuo"/><segue destination="GAM-vc-001" kind="show" identifier="showGame" id="SEG-sg-001"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="fir-80-rif" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+                
+            </objects>
+        </scene>
+        <scene sceneID="GAM-sc-000">
+            <objects>
+                <viewController id="GAM-vc-001" customClass="GameViewController" customModule="CardWar" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="GAM-vw-002">
+                        <rect key="frame" x="0.0" y="0.0" width="852" height="393"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="PC" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GAM-lN-010">
+                                <rect key="frame" x="83" y="8" width="30" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label><label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GAM-lS-011">
+                                <rect key="frame" x="88" y="31" width="20" height="41"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="34"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label><imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="card_back" translatesAutoresizingMaskIntoConstraints="NO" id="GAM-lC-012">
+                                <rect key="frame" x="229" y="56" width="187" height="283"/>
+                                <constraints><constraint firstAttribute="width" secondItem="GAM-lC-012" secondAttribute="height" multiplier="0.7" id="own-34-nwo"/></constraints>
+                                
+                            </imageView><label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Player" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GAM-rN-013">
+                                <rect key="frame" x="720" y="8" width="50" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label><label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GAM-rS-014">
+                                <rect key="frame" x="735" y="31" width="20" height="41"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="34"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label><imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="card_back" translatesAutoresizingMaskIntoConstraints="NO" id="GAM-rC-015">
+                                <rect key="frame" x="436" y="56" width="187" height="283"/>
+                                
+                                
+                            </imageView><imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="stopwatch" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="GAM-wa-016">
+                                <rect key="frame" x="401" y="142" width="50" height="50"/>
+                                <constraints><constraint firstAttribute="width" constant="50" id="own-35-nwo"/><constraint firstAttribute="height" constant="50" id="own-36-nwo"/></constraints>
+                                <color key="tintColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </imageView><label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="5" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GAM-ti-017">
+                                <rect key="frame" x="415" y="200" width="22" height="48"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="40"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label><label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Round 0 / 10" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GAM-ro-018">
+                                <rect key="frame" x="384" y="351" width="84" height="17"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="GAM-sa-003"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="GAM-wa-016" firstAttribute="centerX" secondItem="GAM-sa-003" secondAttribute="centerX" id="con-37-noc"/><constraint firstItem="GAM-sa-003" firstAttribute="centerY" secondItem="GAM-wa-016" secondAttribute="bottom" constant="4" id="con-38-noc"/><constraint firstItem="GAM-ti-017" firstAttribute="centerX" secondItem="GAM-sa-003" secondAttribute="centerX" id="con-39-noc"/><constraint firstItem="GAM-ti-017" firstAttribute="top" secondItem="GAM-sa-003" secondAttribute="centerY" constant="4" id="con-40-noc"/><constraint firstItem="GAM-ro-018" firstAttribute="centerX" secondItem="GAM-sa-003" secondAttribute="centerX" id="con-41-noc"/><constraint firstItem="GAM-sa-003" firstAttribute="bottom" secondItem="GAM-ro-018" secondAttribute="bottom" constant="8" id="con-42-noc"/><constraint firstItem="GAM-sa-003" firstAttribute="centerX" secondItem="GAM-lC-012" secondAttribute="trailing" constant="60" id="con-43-noc"/><constraint firstItem="GAM-rC-015" firstAttribute="leading" secondItem="GAM-sa-003" secondAttribute="centerX" constant="60" id="con-44-noc"/><constraint firstItem="GAM-lC-012" firstAttribute="centerY" secondItem="GAM-sa-003" secondAttribute="centerY" constant="6" id="con-45-noc"/><constraint firstItem="GAM-rC-015" firstAttribute="centerY" secondItem="GAM-sa-003" secondAttribute="centerY" constant="6" id="con-46-noc"/><constraint firstItem="GAM-lC-012" firstAttribute="height" secondItem="GAM-sa-003" secondAttribute="height" multiplier="0.72" id="con-47-noc"/><constraint firstItem="GAM-rC-015" firstAttribute="height" secondItem="GAM-lC-012" secondAttribute="height" id="con-48-noc"/><constraint firstItem="GAM-rC-015" firstAttribute="width" secondItem="GAM-lC-012" secondAttribute="width" id="con-49-noc"/><constraint firstItem="GAM-lN-010" firstAttribute="top" secondItem="GAM-sa-003" secondAttribute="top" constant="8" id="con-50-noc"/><constraint firstItem="GAM-lN-010" firstAttribute="leading" secondItem="GAM-sa-003" secondAttribute="leading" constant="24" id="con-51-noc"/><constraint firstItem="GAM-lS-011" firstAttribute="top" secondItem="GAM-lN-010" secondAttribute="bottom" constant="2" id="con-52-noc"/><constraint firstItem="GAM-lS-011" firstAttribute="centerX" secondItem="GAM-lN-010" secondAttribute="centerX" id="con-53-noc"/><constraint firstItem="GAM-rN-013" firstAttribute="top" secondItem="GAM-sa-003" secondAttribute="top" constant="8" id="con-54-noc"/><constraint firstItem="GAM-sa-003" firstAttribute="trailing" secondItem="GAM-rN-013" secondAttribute="trailing" constant="24" id="con-55-noc"/><constraint firstItem="GAM-rS-014" firstAttribute="top" secondItem="GAM-rN-013" secondAttribute="bottom" constant="2" id="con-56-noc"/><constraint firstItem="GAM-rS-014" firstAttribute="centerX" secondItem="GAM-rN-013" secondAttribute="centerX" id="con-57-noc"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="leftNameLabel" destination="GAM-lN-010" id="out-58-tuo"/><outlet property="leftScoreLabel" destination="GAM-lS-011" id="out-59-tuo"/><outlet property="leftCardImageView" destination="GAM-lC-012" id="out-60-tuo"/><outlet property="rightNameLabel" destination="GAM-rN-013" id="out-61-tuo"/><outlet property="rightScoreLabel" destination="GAM-rS-014" id="out-62-tuo"/><outlet property="rightCardImageView" destination="GAM-rC-015" id="out-63-tuo"/><outlet property="timerLabel" destination="GAM-ti-017" id="out-64-tuo"/><outlet property="roundLabel" destination="GAM-ro-018" id="out-65-tuo"/><segue destination="RES-vc-001" kind="show" identifier="showResult" id="SEG-sg-002"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="fir-81-rif" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+                
+            </objects>
+        </scene>
+        <scene sceneID="RES-sc-000">
+            <objects>
+                <viewController id="RES-vc-001" customClass="ResultViewController" customModule="CardWar" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="RES-vw-002">
+                        <rect key="frame" x="0.0" y="0.0" width="852" height="393"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="trophy.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="RES-tr-010">
+                                <rect key="frame" x="396" y="47" width="60" height="60"/>
+                                <constraints><constraint firstAttribute="width" constant="60" id="own-66-nwo"/><constraint firstAttribute="height" constant="60" id="own-67-nwo"/></constraints>
+                                <color key="tintColor" systemColor="systemYellowColor"/>
+                            </imageView><label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Winner:" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="RES-wi-011">
+                                <rect key="frame" x="360" y="117" width="132" height="48"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="40"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label><label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="score:" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="RES-sc-012">
+                                <rect key="frame" x="385" y="175" width="82" height="36"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="30"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label><button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="RES-ba-013">
+                                <rect key="frame" x="316" y="298" width="220" height="54"/>
+                                <constraints><constraint firstAttribute="width" constant="220" id="own-68-nwo"/><constraint firstAttribute="height" constant="54" id="own-69-nwo"/></constraints>
+                                <color key="backgroundColor" red="0.27000000000000002" green="0.45000000000000001" blue="0.77000000000000002" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="20"/>
+                                <state key="normal" title="BACK TO MENU"><color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/></state>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="10"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections><segue destination="RES-ex-004" kind="unwind" unwindAction="unwindToMenu:" id="SEG-sg-003"/></connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="RES-sa-003"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="RES-wi-011" firstAttribute="top" secondItem="RES-tr-010" secondAttribute="bottom" constant="10" id="con-70-noc"/><constraint firstItem="RES-tr-010" firstAttribute="centerX" secondItem="RES-sa-003" secondAttribute="centerX" id="con-71-noc"/><constraint firstItem="RES-wi-011" firstAttribute="centerX" secondItem="RES-sa-003" secondAttribute="centerX" id="con-72-noc"/><constraint firstItem="RES-wi-011" firstAttribute="centerY" secondItem="RES-sa-003" secondAttribute="centerY" constant="-20" id="con-73-noc"/><constraint firstItem="RES-sc-012" firstAttribute="top" secondItem="RES-wi-011" secondAttribute="bottom" constant="10" id="con-74-noc"/><constraint firstItem="RES-sc-012" firstAttribute="centerX" secondItem="RES-sa-003" secondAttribute="centerX" id="con-75-noc"/><constraint firstItem="RES-sa-003" firstAttribute="bottom" secondItem="RES-ba-013" secondAttribute="bottom" constant="20" id="con-76-noc"/><constraint firstItem="RES-ba-013" firstAttribute="centerX" secondItem="RES-sa-003" secondAttribute="centerX" id="con-77-noc"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="scoreLabel" destination="RES-sc-012" id="out-78-tuo"/><outlet property="winnerLabel" destination="RES-wi-011" id="out-79-tuo"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="fir-82-rif" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+                <exit id="RES-ex-004" userLabel="Exit" sceneMemberID="exit"/>
+            </objects>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="GlobeEastHalf" width="150" height="300"/>
+        <image name="GlobeWestHalf" width="150" height="300"/>
+        <image name="card_back" width="300" height="420"/>
+        <image name="stopwatch" catalog="system" width="121" height="128"/>
+        <image name="trophy.fill" catalog="system" width="128" height="117"/>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemYellowColor">
+            <color red="1" green="0.80000000000000004" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
